@@ -13,10 +13,15 @@ The repurchase destruction starts from 10 ETTK. During the public offering perio
 The total supplies of ETTK reach 80 million, which is distributed by official party, early investors and multiple mining parties in later period. 
 
 10% for investors: Early participants of public offering (8 million ETTK) 
+
 15% for retention: Distribution as per market supply and demand (12 million ETTK) 
+
 6.25% for official party: Blockchain laboratory (5 million ETTK is gradually released after hedging for three years) 
+
 6.25% for foundation: Ethtikal Foundation (5 million ETTK is gradually released after hedging for three years) 
+
 62.5% for miner: 37.5% public network mining and 12.5% diversified ecological mining (40 million ETTK mining) 
+
 12.5% for sell-out at high price: Early co-founder (10 million sell-out at high price adopts the linear release as per the contribution value) 
 
 1.4 Proportion of public offering ETTK/USDT 
