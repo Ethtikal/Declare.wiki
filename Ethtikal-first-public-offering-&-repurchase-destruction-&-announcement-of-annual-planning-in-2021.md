@@ -1,4 +1,5 @@
-Ethtikal first public offering 
+**Ethtikal first public offering**
+ 
 1.1 Ethtikal officially starts the first public offering and repurchase destruction plan at the same time at UTC20:00 on January 20, 2021. 
 There are 1 million ETTK tokens in total in this public offering. The minimum token value starts from USD 50 in the first public offering, with the proportion of 1:2 between ETTK and USDT. 
 The repurchase destruction starts from 10 ETTK. During the public offering period, the repurchase proportion is synchronous with the public offering price. After the public offering, repurchase proportion is converted based on the average value of the last public offering price and Ethtikal platform income. 
@@ -24,7 +25,8 @@ The total supplies of ETTK reach 80 million, which is distributed by official pa
 The users participating in the public offering shall transfer USDT to the first public offering address (starting from 50 USDT): 
 0x43ba02F972AFa2994F9654224669236E1f91AeDd
 
-Repurchase destruction of Ethtikal 
+**Repurchase destruction of Ethtikal **
+
 2.1 Repurchase destruction scheme 
 In order to ensure the benefit of investors and the ETTK scarcity at Stock Exchange after public offering, Ethtikal adopts the repurchase destruction plan. If users participate in repurchase destruction, ETTK will destroy permanently to avoid flowing into the market. 
 As a result, the quantity of mainstream Stock Exchange launched after public offering of ETTK is more scarce and precious. The repurchase destruction plan is applicable to all users holding ETTK tokens who can participate in repurchase destruction as per their ideal price to obtain the corresponding incomes. 
@@ -58,7 +60,7 @@ When the public offering of all subordinates invited and recommended by you reac
 Besides, the users with Grade I Ethtikal node identity will also enjoy the permanent official dividend support with all language leaders in the world. 
 
 
-Planning of Ethtikal in 2021 (please refer to the official business proposal for details) 
+**Planning of Ethtikal in 2021 (please refer to the official business proposal for details) **
 
 January 1, 2021: Ethtikal starts applying for registration 
 
