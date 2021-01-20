@@ -1,3 +1,5 @@
+**Ethtikal first public offering & repurchase destruction & announcement of annual planning in 2021**
+
 **Ethtikal first public offering**
  
 1.1 Ethtikal officially starts the first public offering and repurchase destruction plan at the same time at UTC20:00 on January 20, 2021. 
